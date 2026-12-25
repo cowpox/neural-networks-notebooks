@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these notebooks, please cite them using the metadata below."
+title: "Neural networks notebooks"
+abstract: "Python notebooks of an open course on artificial neural networks, in Portuguese and English. The course, with 38 lessons in seven modules, is published at https://redesneurais.ia.br/."
+type: software
+authors:
+  - given-names: "Adriano Lucio Uchoa"
+    family-names: "Brandao"
+repository-code: "https://github.com/cowpox/neural-networks-notebooks"
+url: "https://redesneurais.ia.br/"
+license:
+  - MIT
+  - CC-BY-NC-4.0
+keywords:
+  - neural networks
+  - machine learning
+  - deep learning
+  - Jupyter notebooks
+  - open educational resources

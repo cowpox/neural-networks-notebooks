@@ -19,6 +19,7 @@ On the site, each lesson has the full text with derivations, figures and referen
 | --- | --- |
 | `pt/` | the 35 notebooks in Portuguese |
 | `en/` | the same 35 notebooks in English |
+| `data/` | the dataset used by lesson 28, unmodified, with its attribution (CC BY 4.0) |
 
 The English notebooks are translations of the Portuguese ones: text, comments and labels are translated, and the computations and numerical results are the same. A file has the same name in both folders.
 
@@ -29,7 +30,7 @@ The notebooks are generated from the course pages and copied here automatically 
 - **Google Colab:** use the "Open in Colab" button in the index below. Colab already has every library the notebooks use.
 - **On your computer:** Python 3 with Jupyter, NumPy, SciPy, scikit-learn, pandas, matplotlib and PyTorch. The reference run used Python 3.11.
 
-The files have no outputs: run the cells in order, starting with the setup cell. The notebook of lesson 28 downloads a dataset from <https://redesneurais.ia.br/dados/> when the file is not in the notebook's folder.
+The files have no outputs: run the cells in order, starting with the setup cell. The notebook of lesson 28 uses a third-party dataset kept, unmodified, in [`data/`](data/README.md): when the file is not in the notebook's folder, the notebook downloads it from this repository, at a fixed commit, and checks its SHA-256.
 
 ## Index
 

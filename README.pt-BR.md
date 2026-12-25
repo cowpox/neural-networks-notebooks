@@ -19,6 +19,7 @@ No site, cada aula tem o texto completo, com as deduções, as figuras e as refe
 | --- | --- |
 | `pt/` | os 35 notebooks em português |
 | `en/` | os mesmos 35 notebooks em inglês |
+| `data/` | o conjunto de dados usado pela aula 28, sem alterações, com a atribuição (CC BY 4.0) |
 
 Os notebooks em inglês são traduções dos notebooks em português: o texto, os comentários e os rótulos são traduzidos, e as contas e os resultados numéricos são os mesmos. Um arquivo tem o mesmo nome nas duas pastas.
 
@@ -29,7 +30,7 @@ Os notebooks são gerados a partir das páginas do curso e copiados para cá aut
 - **Google Colab:** use o botão "Abrir no Colab" do índice abaixo. O Colab já tem todas as bibliotecas que os notebooks usam.
 - **No seu computador:** Python 3 com Jupyter, NumPy, SciPy, scikit-learn, pandas, matplotlib e PyTorch. A execução de referência usou o Python 3.11.
 
-Os arquivos vêm sem as saídas: rode as células em ordem, começando pela de preparação. O notebook da aula 28 baixa um conjunto de dados de <https://redesneurais.ia.br/dados/> quando o arquivo não está na pasta do notebook.
+Os arquivos vêm sem as saídas: rode as células em ordem, começando pela de preparação. O notebook da aula 28 usa um conjunto de dados de terceiros guardado, sem alterações, em [`data/`](data/README.md): quando o arquivo não está na pasta do notebook, ele o baixa deste repositório, num commit fixo, e confere o SHA-256.
 
 ## Índice
 

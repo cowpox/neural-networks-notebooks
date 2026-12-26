@@ -1,19 +1,34 @@
 cff-version: 1.2.0
 message: "If you use these notebooks, please cite them using the metadata below."
 title: "Neural networks notebooks"
-abstract: "Python notebooks of an open course on artificial neural networks, in Portuguese and English. The course, with 38 lessons in seven modules, is published at https://redesneurais.ia.br/."
+abstract: "Python notebooks of an open course on artificial neural networks, in Portuguese (pt/) and English (en/). There are 35 notebooks in each language, indexed by the seven modules of the course (the last module, lessons 37 and 38, has no notebook); the English notebooks are translations of the Portuguese ones, with the same computations and numerical results. Each notebook reproduces the numbers and figures of one lesson using NumPy, SciPy, scikit-learn, pandas, matplotlib and PyTorch, and can be run in Google Colab or locally with Python 3. The course, with 38 lessons, interactive experiments, questions and flashcards, is published at https://redesneurais.ia.br/ (Portuguese) and https://redesneurais.ia.br/en/ (English)."
 type: software
 authors:
   - given-names: "Adriano Lucio Uchoa"
     family-names: "Brandao"
+    orcid: "https://orcid.org/0009-0000-2871-9787"
 repository-code: "https://github.com/cowpox/neural-networks-notebooks"
 url: "https://redesneurais.ia.br/"
 license:
   - MIT
   - CC-BY-NC-4.0
 keywords:
+  - artificial neural networks
   - neural networks
   - machine learning
   - deep learning
+  - Python
   - Jupyter notebooks
+  - Google Colab
   - open educational resources
+  - bilingual
+references:
+  - type: data
+    title: "sensAIfood cereal NIR data (wheat, corn, barley) and reference protein and moisture (Grainit set)"
+    authors:
+      - name: "sensAIfood (COST Action IG19145)"
+    version: "1"
+    date-released: "2025-07-08"
+    doi: "10.5281/zenodo.15838272"
+    license: CC-BY-4.0
+    notes: "The file Corn_sensAIfood_Grainit.csv is stored unmodified in data/ and used by the notebooks of lesson 28."

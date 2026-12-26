@@ -117,4 +117,6 @@ Os dados de citação estão em [`CITATION.cff`](CITATION.cff); o GitHub os most
 
 ## Autoria
 
-Adriano Lucio Uchoa Brandao.
+Adriano Lucio Uchoa Brandao, ORCID [0009-0000-2871-9787](https://orcid.org/0009-0000-2871-9787). Os notebooks são de autoria individual.
+
+A origem do curso e os créditos dos recursos adaptados de um projeto anterior estão na [página Sobre](https://redesneurais.ia.br/sobre/#origem) do curso.

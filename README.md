@@ -117,4 +117,6 @@ The citation data are in [`CITATION.cff`](CITATION.cff); GitHub shows them in th
 
 ## Author
 
-Adriano Lucio Uchoa Brandao.
+Adriano Lucio Uchoa Brandao, ORCID [0009-0000-2871-9787](https://orcid.org/0009-0000-2871-9787). The notebooks are the author's individual work.
+
+How the course began, and the credits for resources adapted from an earlier project, are on the course's [About page](https://redesneurais.ia.br/en/about/#origem).

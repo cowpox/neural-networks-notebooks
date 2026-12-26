@@ -2,6 +2,8 @@
 
 **English** · [Português](README.pt-BR.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648205.svg)](https://doi.org/10.5281/zenodo.25648205)
+
 Python notebooks of an open course on artificial neural networks, in Portuguese and English. The course is free and is published at:
 
 - <https://redesneurais.ia.br/> (Portuguese)
@@ -107,7 +109,36 @@ Lessons 37 and 38 have no notebook.
 
 ## How to cite
 
-The citation data are in [`CITATION.cff`](CITATION.cff); GitHub shows them in the "Cite this repository" menu.
+The notebooks are published on Zenodo as *Artificial Neural Networks: Python Notebooks for an Interactive Bilingual Course*, version 1.0.0 (December 26, 2026). Cite the version you used:
+
+- DOI of version 1.0.0: [10.5281/zenodo.25648205](https://doi.org/10.5281/zenodo.25648205)
+- DOI for all versions (always resolves to the latest one): [10.5281/zenodo.25648204](https://doi.org/10.5281/zenodo.25648204)
+
+APA:
+
+> Brandao, A. L. U. (2026). *Artificial neural networks: Python notebooks for an interactive bilingual course* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25648205
+
+BibTeX:
+
+```bibtex
+@software{brandao2026notebooks,
+  author    = {Brandao, Adriano Lucio Uchoa},
+  title     = {Artificial Neural Networks: Python Notebooks for an Interactive Bilingual Course},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25648205},
+  url       = {https://doi.org/10.5281/zenodo.25648205}
+}
+```
+
+The same data are in [`CITATION.cff`](CITATION.cff); GitHub shows them in the "Cite this repository" menu. Other styles, including ABNT, are on the course's [About page](https://redesneurais.ia.br/en/about/#citar).
+
+The course itself is a separate work on Zenodo. To cite it:
+
+> Brandao, A. L. U. (2026). *Artificial neural networks: An interactive bilingual course* (Version 1.0.0) [Online course]. Zenodo. https://doi.org/10.5281/zenodo.25648183
+
+(DOI for all versions of the course: [10.5281/zenodo.25648182](https://doi.org/10.5281/zenodo.25648182))
 
 ## License
 

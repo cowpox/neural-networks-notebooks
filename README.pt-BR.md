@@ -2,6 +2,8 @@
 
 [English](README.md) · **Português**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648205.svg)](https://doi.org/10.5281/zenodo.25648205)
+
 Notebooks em Python de um curso aberto de redes neurais artificiais, em português e em inglês. O curso é gratuito e está publicado em:
 
 - <https://redesneurais.ia.br/> (português)
@@ -107,7 +109,40 @@ As aulas 37 e 38 não têm notebook.
 
 ## Como citar
 
-Os dados de citação estão em [`CITATION.cff`](CITATION.cff); o GitHub os mostra no menu "Cite this repository".
+Os notebooks estão publicados no Zenodo como *Artificial Neural Networks: Python Notebooks for an Interactive Bilingual Course*, versão 1.0.0 (26 de dezembro de 2026). Cite a versão que você usou:
+
+- DOI da versão 1.0.0: [10.5281/zenodo.25648205](https://doi.org/10.5281/zenodo.25648205)
+- DOI de todas as versões (leva sempre à mais recente): [10.5281/zenodo.25648204](https://doi.org/10.5281/zenodo.25648204)
+
+ABNT (NBR 6023), com a data em que você acessou:
+
+> BRANDAO, Adriano Lucio Uchoa. **Artificial Neural Networks**: Python notebooks for an interactive bilingual course. Versão 1.0.0. [S. l.]: Zenodo, 2026. DOI: 10.5281/zenodo.25648205. Disponível em: https://doi.org/10.5281/zenodo.25648205. Acesso em: dd mmm. aaaa.
+
+APA:
+
+> Brandao, A. L. U. (2026). *Artificial neural networks: Python notebooks for an interactive bilingual course* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25648205
+
+BibTeX:
+
+```bibtex
+@software{brandao2026notebooks,
+  author    = {Brandao, Adriano Lucio Uchoa},
+  title     = {Artificial Neural Networks: Python Notebooks for an Interactive Bilingual Course},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25648205},
+  url       = {https://doi.org/10.5281/zenodo.25648205}
+}
+```
+
+Os mesmos dados estão em [`CITATION.cff`](CITATION.cff); o GitHub os mostra no menu "Cite this repository". As referências também estão na [página Sobre](https://redesneurais.ia.br/sobre/#citar) do curso.
+
+O curso é uma obra separada no Zenodo. Para citá-lo:
+
+> BRANDAO, Adriano Lucio Uchoa. **Artificial Neural Networks**: an interactive bilingual course. Versão 1.0.0. [S. l.]: Zenodo, 2026. DOI: 10.5281/zenodo.25648183. Disponível em: https://doi.org/10.5281/zenodo.25648183. Acesso em: dd mmm. aaaa.
+
+(DOI de todas as versões do curso: [10.5281/zenodo.25648182](https://doi.org/10.5281/zenodo.25648182))
 
 ## Licença
 
